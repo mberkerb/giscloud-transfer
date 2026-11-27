@@ -1,0 +1,14 @@
+{
+  "source_map_id": 100001,
+  "source_layer_id": 100002,
+  "main_map_id": 200001,
+  "main_layer_id": 200002,
+  "isotope_map_id": 300001,
+  "isotope_layer_id": 300002,
+  "export_dir": "data/export",
+  "input_dir": "data/input",
+  "work_dir": "data/transfer",
+  "workbook_pattern": "*v3.xlsx",
+  "coordinate_epsg": 23035,
+  "isotope_source_overrides": {}
+}

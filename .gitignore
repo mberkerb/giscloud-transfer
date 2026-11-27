@@ -1,0 +1,33 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+config.json
+config.local.*
+credentials*
+token*
+*.pem
+*.key
+
+# Project data, exports, media, backups and notebooks
+data/
+outputs/
+giscloud_export/
+*.xlsx
+*.xls
+*.csv
+*.ipynb
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.zip
+*.partial
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
